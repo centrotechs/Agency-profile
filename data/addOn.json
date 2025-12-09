@@ -1,0 +1,28 @@
+[
+    {
+      "name": "Hosting + Domain",
+      "price": "500rb/tahun",
+      "description": "*Harga fleksibel tergantung kebutuhan"
+    },
+    {
+      "name": "Copywriting",
+      "price": "100rb/halaman",
+      "description": ""
+    },
+    {
+      "name": "Desain Figma Full",
+      "price": "1 jt/project",
+      "description": "*harga flexibel tergantung desain yang diminta"
+    },
+    {
+      "name": "Maintenance",
+      "price": "200rb/bulan",
+      "description": ""
+    },
+    {
+      "name": "Integrasi Payment Gateway",
+      "price": "550rb",
+      "description": "*Harga fleksibel tergantung kebutuhan"
+    }
+  ]
+  

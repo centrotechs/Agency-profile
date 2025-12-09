@@ -1,0 +1,79 @@
+[
+    {
+      "title": "Dashboard Pengelolahan Bank Sampah",
+      "category": "Web Development",
+      "description": "Website Dashboard Pengelolaan Bank Sampah, yang memiliki sistem terintegrasi yang berfungsi sebagai pusat kendali dan pemantauan aktivitas operasional bank sampah.",
+      "color": "from-primary/20 to-primary/5",
+      "detailedDescription": "Website Dashboard Pengelolaan Bank Sampah adalah sistem terintegrasi yang menjadi pusat kendali seluruh aktivitas operasional, mulai dari pencatatan transaksi setor–tarik sampah hingga pemantauan keuangan. Setiap transaksi dicatat secara real-time, lengkap dengan jenis, berat, dan nilai jual sampah. Dashboard ini juga mengelola data nasabah seperti saldo dan riwayat transaksi, sekaligus menyajikan laporan visual berupa tabel yang menampilkan riwayat setoran, riwayat transaksi, validasi transaksi, validasi penarikan, hingga laporan bulanan. Dengan kelengkapan fitur tersebut, sistem ini meningkatkan efisiensi, akurasi, dan transparansi, sehingga mempermudah pengambilan keputusan serta mendorong partisipasi aktif para nasabah.",
+      "images": [
+        "/portfolio/bank_sampah/1.png",
+        "/portfolio/bank_sampah/2.png",
+        "/portfolio/bank_sampah/7.png",
+        "/portfolio/bank_sampah/9.png"
+
+      ],
+      "stack": ["Laravel 12", "Laravel Brezee(auth)", "PostgreSQL", "Tailwind CSS"],
+      "liveDemo": "",
+      "githubRepo": ""
+    },
+    {
+      "title": "Click & Collect",
+      "category": "Web Development",
+      "description": "Sistem Click & Collect yang dikembangkan ini dirancang untuk mengoptimalkan pelayanan pada Warung Makan Warmingan20 dengan mengintegrasikan proses pemesanan online dan offline.",
+      "color": "from-primary/20 to-primary/5",
+      "detailedDescription": "Sistem Click & Collect pada Warung Makan Warmingan20 dirancang untuk mengoptimalkan pelayanan dengan mengintegrasikan pemesanan online dan offline dalam satu alur yang efisien. Sistem ini mencakup pengelolaan menu dan ketersediaan secara real-time, termasuk informasi nama, harga, foto, stok, serta kapasitas kursi untuk reservasi. Pemesanan dapat dilakukan melalui website ataupun pemindaian QR code di meja tanpa login, dan setiap pesanan otomatis tercatat serta diteruskan ke dapur. Di dapur, sistem menerapkan antrian FIFO (First-In, First-Out) berdasarkan waktu dan prioritas penyajian, memastikan pesanan diproses secara adil dan tepat waktu. Selain itu, sistem pembayaran terintegrasi mendukung metode tunai dan non-tunai via QRIS Midtrans, dengan status pembayaran yang diperbarui real-time dan menjadi pemicu pengiriman pesanan ke antrian dapur. Dengan integrasi menyeluruh ini, proses pemesanan hingga penyajian menjadi lebih cepat, teratur, dan efisien.",
+      "images": [
+        "/portfolio/rumah_makan/1.png",
+        "/portfolio/rumah_makan/2.png",
+        "/portfolio/rumah_makan/3.png"
+      ],
+      "stack": ["Laravel 12", "PostgreSQL", "Laravel Brezee(auth)", "Tailwind CSS"],
+      "liveDemo": "https://dadangprakoso7.github.io/yoges-click-and-collect-TA/FE.html",
+      "githubRepo": ""
+    },
+    {
+      "title": "UMKM UD.Al-Karomah",
+      "category": "Web Development",
+      "description": "Merancang dan membangun website lengkap (landing page + CMS) untuk UMKM UD. Al-Karomah, produsen Rengginang Madura organik asal Bangkalan.",
+      "color": "from-primary/20 to-primary/5",
+      "detailedDescription": "Proyek ini berfokus pada perancangan dan pembangunan website lengkap, mencakup landing page modern dan sistem manajemen konten (CMS), untuk UMKM UD. Al-Karomah, produsen Rengginang Madura organik dari Bangkalan. Tujuannya adalah memodernisasi cara pemasaran produk camilan tradisional seperti Te-Lor, Ba-Lor, dan Ko-Lor agar mampu bersaing di era digital. Website yang dikembangkan dirancang responsif sehingga nyaman diakses melalui berbagai perangkat, sekaligus dilengkapi CMS yang memungkinkan pemilik usaha mengelola konten secara mandiri—mulai dari informasi produk, pembaruan harga, unggahan gambar, hingga profil usaha—semua tanpa membutuhkan keterampilan teknis. Dengan hadirnya platform digital ini, UMKM dapat membangun citra yang lebih profesional, menjangkau pasar lebih luas, serta meningkatkan efektivitas promosi dan penjualan produk.",
+      "images": [
+        "/portfolio/al_karomah/1.png",
+        "/portfolio/al_karomah/2.png"
+
+      ],
+      "stack": ["HTML", "Tailwind CSS", "Javascript", "Laravel 12", "My SQL"],
+      "liveDemo": "https://ud-al-karomah.my.id/",
+      "githubRepo": ""
+    },
+    {
+      "title": "UMKM UD.Pandawa Lima",
+      "category": "Web Development",
+      "description": "Mengembangkan website untuk UD. Pandawa Lima yang menampilkan portofolio produk kerupuk tradisional mereka secara profesional.",
+      "color": "from-primary/20 to-primary/5",
+      "detailedDescription": "Proyek ini berfokus pada pengembangan website profesional untuk UD. Pandawa Lima, yang berfungsi sebagai etalase digital bagi portofolio produk kerupuk tradisional mereka. Website ini dirancang untuk menampilkan keunggulan produk secara jelas dan meyakinkan—mulai dari kualitas kerupuk yang dibuat tanpa bahan pengawet hingga rasa otentik yang menjadi ciri khas usaha tersebut. Selain itu, platform ini juga menonjolkan aspek legalitas usaha seperti NIB dan sertifikasi Halal, sehingga meningkatkan kepercayaan calon pelanggan maupun mitra dari berbagai daerah. Dengan hadirnya website ini, UD. Pandawa Lima dapat memperluas jangkauan pemasaran, memperkuat citra brand, dan memudahkan publik dalam mengenal produk maupun kredibilitas usaha secara menyeluruh.",
+      "images": [
+        "/portfolio/pandawa_lima/1.png"
+      ],
+      "stack": ["HTML", "Tailwind CSS", "Javascript", "Laravel 12", "My SQL"],
+      "liveDemo": "https://ud-pandawa-lima.my.id/",
+      "githubRepo": ""
+    },
+    {
+      "title": "Sistem Pendaftaran Pelatihan Rumah Inovatif",
+      "category": "Web Development",
+      "description": "Mengembangkan sistem pendaftaran pelatihan di BPSDMP Kominfo Surabaya yang berbasis web menggunakan PHP (Laravel) dan SQLite, sehingga berhasil meningkatkan efisiensi proses pendaftaran hingga 80%.",
+      "color": "from-primary/20 to-primary/5",
+      "detailedDescription": "Mengembangkan sistem pendaftaran pelatihan di BPSDMP Kominfo Surabaya berbasis web menggunakan PHP (Laravel) dan SQLite, dengan fokus pada peningkatan efisiensi dan kemudahan operasional bagi peserta maupun admin. Sistem ini dirancang untuk menggantikan proses pendaftaran manual yang sebelumnya memakan waktu dan rawan kesalahan. Melalui platform yang lebih terstruktur, peserta dapat melakukan pendaftaran secara mandiri, mengunggah dokumen, serta memantau status pendaftaran dengan lebih mudah. Di sisi admin, sistem menyediakan fitur pengelolaan data peserta, validasi berkas, hingga pembuatan laporan otomatis, sehingga mempercepat alur kerja dan mengurangi beban administratif. Penerapan teknologi ini tidak hanya meningkatkan akurasi data, tetapi juga mempercepat proses pendaftaran hingga 80%, menjadikan operasional pelatihan jauh lebih efisien, modern, dan terukur.",
+      "images": [
+        "/portfolio/sistem_pendaftaran/magang1.jpg",
+        "/portfolio/sistem_pendaftaran/1.png",
+        "/portfolio/sistem_pendaftaran/2.png",
+        "/portfolio/sistem_pendaftaran/3.png"
+      ],
+      "stack": ["Laravel 11", "SQ Lite", "Laravel Blade","HTML", "Tailwind CSS"],
+      "liveDemo": "",
+      "githubRepo": ""
+    } 
+  ]
+  

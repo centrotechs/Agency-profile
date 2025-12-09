@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Paket Basic",
+    "description": "Paket website sederhana untuk bisnis kecil/UMKM atau personal branding.",
+    "price": "800Rb",
+    "features": [
+      { "text": "Konsultasi Gratis", "included": true },
+      {
+        "text": "1 Halaman (Landing Page sederhana) / 1 desain",
+        "included": true
+      },
+      { "text": "Tampilan responsif (mobile-friendly)", "included": true },
+      { "text": "Contact form / CTA WhatsApp", "included": true },
+      { "text": "Revisi: 1x", "included": true },
+      { "text": "Waktu pengerjaan 2-3 hari", "included": true },
+
+      { "text": "Animasi / interaksi kompleks", "included": false },
+      { "text": "Hosting & domain", "included": false },
+      { "text": "Logo / brand guidelines", "included": false }
+    ],
+    "cta": "Pesan Sekarang",
+    "highlighted": false
+  },
+  {
+    "name": "Paket Standart",
+    "description": "Paket website profesional dengan desain modern dan fitur standart.",
+    "price": "1.5 jt",
+    "features": [
+      { "text": "Konsultasi Gratis", "included": true },
+      {
+        "text": "3–5 Halaman website / desain multi-section lengkap + Basic CMS",
+        "included": true
+      },
+      { "text": "Integrasi WhatsApp & Form", "included": true },
+      { "text": "Mobile-first responsive", "included": true },
+      { "text": "Basic SEO + pengisian konten", "included": true },
+      { "text": "Waktu Pengerjaan 5-7 hari", "included": true },
+      { "text": "1x Revisi kecil dan 1x Revisi besar", "included": true }
+    ],
+    "cta": "Pesan Sekarang",
+    "highlighted": false
+  },
+  {
+    "name": "Premium",
+    "description": "Website lengkap untuk bisnis yang membutuhkan tampilan premium dan optimasi SEO.",
+    "price": "3.5jt",
+    "features": [
+      { "text": "Konsultasi Gratis", "included": true },
+      { "text": "6–10 Halaman website custom", "included": true },
+      {
+        "text": "Integrasi API (email, form, WhatsApp, dsb.)",
+        "included": true
+      },
+      { "text": "UI/UX premium", "included": true },
+      { "text": "SEO On-Page lengkap", "included": true },
+      { "text": "Performance optimization (90+ PageSpeed)", "included": true },
+      { "text": "Waktu Pengerjaan 10–14 hari", "included": true },
+      { "text": "3x revisi kecil dan 2x revisi besar", "included": true },
+      { "text": "Bonus: Setup Search Console & Analytics", "included": true }
+    ],
+    "cta": "Pesan Sekarang",
+    "highlighted": false
+  },
+  {
+    "name": "Ultimate",
+    "description": "Website custom + fitur lanjutan untuk bisnis yang membutuhkan sistem lengkap.",
+    "price": "Hubungi Kami",
+    "features": [
+      { "text": "Konsultasi Gratis", "included": true },
+      { "text": "Custom website (10+ Halaman)", "included": true },
+      {
+        "text": "Integrasi database / blog / katalog produk / booking system",
+        "included": true
+      },
+      { "text": "UI/UX Figma full", "included": true },
+      { "text": "SEO + copywriting premium", "included": true },
+      { "text": "Unlimited revisi", "included": true },
+      { "text": "Bonus: 2 bulan maintenance", "included": true }
+    ],
+    "cta": "Pesan Sekarang",
+    "highlighted": false
+  }
+]

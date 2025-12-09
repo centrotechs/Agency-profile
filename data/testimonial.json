@@ -1,0 +1,30 @@
+[
+      {
+    "name": "Rahma",
+    "role": "Pemilik Usaha UD.Al-karomah",
+    "content":
+      "Design Cantik dan Informasinya Mudah Dimengerti sehingga sangat membantu usaha rengginang saya terlihat lebih profesional. Tampilan produk rapi, deskripsi jelas, dan website cepat diakses. CMS sederhananya memudahkan saya mengganti foto, harga, dan varian rasa kapan saja. Solusi yang sangat mendukung UMKM.",
+    "rating": 4
+  },
+      {
+    "name": "Imam Khusaeri",
+    "role": "Pemilik Usaha UD.Pandawa Lima",
+    "content":
+      "Website landing page yang dibuat sangat membantu peningkatan penjualan kerupuk saya. Tampilan produknya lebih menarik, informasinya jelas, dan sudah mobile-friendly. Dengan CMS sederhana yang disediakan, saya bisa mengganti harga, foto produk, dan promo kapan saja tanpa perlu bantuan developer. Hasil kerja sangat memuaskan.",
+    "rating": 4
+  },
+      {
+    "name": "Priyo Gesang",
+    "role": "Mahasiswa, Pemilik Usaha",
+    "content":
+      "Aplikasi ini membantu meningkatkan penjualan restoran kami. Pesanan masuk lebih tertata, tidak ada lagi pesanan yang terlewat, dan sistem dashboardnya memudahkan saya memantau transaksi harian. Fitur manajemen menu dan stok juga sangat membantu mengurangi kesalahan operasional",
+    "rating": 5
+  },
+      {
+    "name": "Farid fajar",
+    "role": "Mahasiswa",
+    "content":
+      "Sistem yang dibangun memiliki struktur UI/UX yang jelas, responsif, dan mudah dipahami.",
+    "rating": 5
+  }
+]
